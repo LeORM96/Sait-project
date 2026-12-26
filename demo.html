@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Maestro Market | Recruiter Demo</title>
+<meta name="description" content="Interactive sample of the Maestro Market music equipment storefront. No sign-in or real orders.">
+<link rel="stylesheet" href="recruiter-demo.css"><script defer src="recruiter-demo.js"></script></head>
+<body class="sait-demo-page">
+<header class="demo-header"><a href="./" aria-label="Maestro Market start"><img src="images/logo.png" alt="Maestro Market"></a><nav aria-label="Navigation"><a href="Home.html">Original storefront</a><a href="#demo-cart">Sample cart <span id="cart-count">0</span></a></nav></header>
+<main class="demo-main"><section class="demo-hero"><p class="demo-kicker">SAIT · PORTFOLIO PREVIEW</p><h1>Find your sound.</h1><p>Browse a sample lineup of DJ equipment, filter by product type, and try an interactive cart. This demonstration uses fictional prices and never creates real orders or accounts.</p><span class="demo-badge">No sign-in required</span></section>
+<section class="demo-layout" aria-label="Shop and sample cart">
+<div class="demo-catalog"><h2>Explore the catalog</h2><label for="search-products">Search equipment</label><input id="search-products" type="search" placeholder="Search mixers, headphones…"><div class="demo-filters" role="group" aria-label="Category"><button type="button" class="selected" data-category="all" aria-pressed="true">All</button><button type="button" data-category="Mixers" aria-pressed="false">Mixers</button><button type="button" data-category="Headphones" aria-pressed="false">Headphones</button><button type="button" data-category="Speakers" aria-pressed="false">Speakers</button></div><div id="product-list" class="demo-grid"></div><p id="empty-catalog" hidden>No sample products match that search.</p></div>
+<aside id="demo-cart" class="demo-cart" aria-labelledby="cart-title"><div class="cart-head"><h2 id="cart-title">Sample cart</h2><button id="reset-cart" type="button" class="demo-text-button">Reset</button></div><p class="demo-muted">Temporary, in-memory cart. Refreshing clears your selections.</p><ul id="cart-lines" class="demo-cart-lines"></ul><p id="cart-empty">No products added yet.</p><div class="demo-total"><span>Sample total</span><strong id="cart-total">$0.00</strong></div><button id="sample-checkout" class="demo-cta" type="button" disabled>Preview checkout</button><p id="demo-result" aria-live="polite" role="status"></p><p class="demo-muted">No payment, delivery, booking or account creation.</p></aside></section>
+</main><footer class="demo-footer">Maestro Market · Student web design project · Public sandbox preview</footer>
+</body></html>

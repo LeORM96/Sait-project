@@ -1,0 +1,60 @@
+/* Recruiter preview: isolated, responsive, and matching the original navy/copper palette. */
+.sait-login-page .loginmain{margin:clamp(20px,4vw,75px) auto;width:min(94%,1080px);min-height:0;align-items:stretch}
+.sait-login-page .loginimg{flex:1;min-width:0;padding:40px;display:flex;justify-content:center;align-items:center}
+.sait-login-page .loginlogo{width:min(100%,230px)}
+.sait-login-page .loginbg{flex:1;min-width:0}
+.sait-login-page .logincart{min-height:100%;padding:clamp(22px,4vw,55px)}
+.sait-login-page .logincart h1{font-size:clamp(36px,5vw,65px)}
+.sait-login-page .loginput{display:grid;gap:9px}
+.sait-login-page .loginput input{width:100%;margin:0;opacity:.65}
+.sait-login-page .demo-note{font:500 15px/1.6 system-ui,sans-serif;color:#f6ded0;margin:15px 0}
+.sait-login-page .demo-entry,.sait-login-page .demo-original{display:block;text-align:center;font:700 16px/1.4 system-ui,sans-serif;border-radius:12px;padding:14px;outline-offset:3px;margin-top:5px}
+.sait-login-page .demo-entry{background:#e5aa8e;color:#162836}
+.sait-login-page .demo-entry:hover{background:#f7c5b0}
+.sait-login-page .demo-original{border:1px solid #d5a187;color:#ffdfd0}
+.sait-demo-page{margin:0;background:#162836;color:#f5e6dd;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.sait-demo-page *{box-sizing:border-box}
+.sait-demo-page a{color:#f9c5ae;text-decoration:none}
+.sait-demo-page a:focus-visible,.sait-demo-page button:focus-visible,.sait-demo-page input:focus-visible{outline:3px solid #f9c5ae;outline-offset:3px}
+.demo-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:15px clamp(20px,5vw,65px);background:#101e29;border-bottom:1px solid #406071}
+.demo-header img{width:170px;max-width:100%;display:block}
+.demo-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;font-weight:650}
+#cart-count{padding:3px 9px;border-radius:999px;background:#e5aa8e;color:#162836}
+.demo-main{width:min(1120px,94%);margin:32px auto 48px}
+.demo-hero{background:linear-gradient(130deg,#273f4f,#1b2b3b);border:1px solid #557081;border-radius:20px;padding:clamp(24px,5vw,58px);margin-bottom:30px}
+.demo-kicker{color:#f0bda4;font-size:.8rem;font-weight:800;letter-spacing:.15em;margin:0}
+.demo-hero h1{font-size:clamp(2.3rem,6vw,4.2rem);letter-spacing:-.05em;line-height:1;margin:14px 0}
+.demo-hero p:not(.demo-kicker){max-width:680px;color:#d9e2e6}
+.demo-badge{display:inline-block;border:1px solid #d6a18a;color:#ffd7c3;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700}
+.demo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:24px;align-items:start}
+.demo-catalog h2,.demo-cart h2{font-size:1.55rem;margin:0 0 16px}
+.demo-catalog label{display:block;margin-bottom:6px;color:#d5e2e8}
+.demo-catalog input{font:inherit;width:100%;padding:13px;color:#f4e8e2;background:#223b4c;border:1px solid #658297;border-radius:10px}
+.demo-catalog input::placeholder{color:#a9bdc9}
+.demo-filters{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 20px}
+.sait-demo-page button{font:inherit;cursor:pointer;border-radius:9px;border:none}
+.demo-filters button{padding:8px 12px;background:#284253;color:#f7e5dd;border:1px solid #58798a}
+.demo-filters button.selected,.demo-cta{background:#e5aa8e!important;color:#162836!important;font-weight:750!important}
+.demo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.demo-product{display:flex;flex-direction:column;padding:15px;background:#253c4c;border:1px solid #58758a;border-radius:14px;min-width:0}
+.demo-product img{width:100%;height:130px;object-fit:contain;background:#d9b09a;border-radius:9px;padding:8px}
+.demo-product h3{font-size:1rem;line-height:1.4;margin:12px 0 0;color:#fff}
+.demo-product small{display:block;color:#b7cdd9;margin-bottom:6px}
+.demo-product strong{color:#ffd6bf;margin:8px 0 12px}
+.demo-cta{display:block;padding:11px 13px;width:100%;margin-top:auto}
+.demo-cta:disabled{opacity:.5;cursor:not-allowed}
+.demo-cart{background:#233949;border:1px solid #59768a;padding:20px;border-radius:18px;position:sticky;top:20px}
+.cart-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.demo-text-button{background:transparent;color:#f5c0a8;font-weight:700;padding:4px}
+.demo-muted{font-size:.86rem;color:#b4c7d2;margin:0 0 12px}
+.demo-cart-lines{padding-left:0;list-style:none;display:grid;gap:10px}
+.demo-cart-lines li{border-bottom:1px solid #527080;padding-bottom:12px}
+.demo-cart-lines li span{display:block;overflow-wrap:anywhere}
+.demo-qty{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.demo-qty button{background:#3b5361;color:#fff;padding:6px 10px;min-width:32px}
+.demo-total{display:flex;justify-content:space-between;border-top:1px solid #587585;padding:16px 0;margin-top:15px;gap:12px}
+.demo-total strong{color:#ffcfb3}
+#demo-result{font-size:.87rem;color:#d7ecbf;min-height:1em}
+.demo-footer{padding:24px 16px;text-align:center;color:#c2d4dd;border-top:1px solid #426171;font-size:.9rem}
+@media(max-width:850px){.sait-login-page .loginimg{display:none}.sait-login-page .loginmain{max-width:550px}.sait-login-page footer{flex-wrap:wrap}.sait-login-page header{flex-wrap:wrap;gap:12px}.demo-layout{grid-template-columns:1fr}.demo-cart{position:static}}
+@media(max-width:440px){.demo-grid{grid-template-columns:1fr}.demo-header img{width:135px}.demo-header nav{gap:12px;font-size:.85rem}.sait-login-page .logincart{padding:24px}.sait-login-page footer{display:block}.sait-login-page .feedback{display:none}.sait-login-page .footerlogo,.sait-login-page .webinfo{width:min(100%,250px)}}
